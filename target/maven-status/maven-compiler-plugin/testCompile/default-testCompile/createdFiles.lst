@@ -1,0 +1,5 @@
+AppHooks\ApplicationHooks.class
+stepdefinition\CartStep.class
+Runner\MyTestRunner.class
+stepdefinition\LoginSteps.class
+stepdefinition\ProductListPageSteps.class
